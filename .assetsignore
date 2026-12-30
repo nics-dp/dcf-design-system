@@ -4,6 +4,7 @@
 .vscode
 node_modules
 package.json
+renovate.json
 README.md
 CLAUDE.md
 wrangler.toml
